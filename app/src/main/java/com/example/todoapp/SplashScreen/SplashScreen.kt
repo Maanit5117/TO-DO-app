@@ -33,7 +33,7 @@ class SplashScreen : ComponentActivity() {
         Handler(Looper.getMainLooper()).postDelayed({
             startActivity(Intent(this, MainActivity::class.java))
             finish()
-        }, 1000
+        }, 1500
             )
         enableEdgeToEdge()
         setContent {
